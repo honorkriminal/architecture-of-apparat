@@ -36,7 +36,7 @@
 
 ## 9. Аппаратная диагностика
 
-[Аппаратная_диагностика_ДЗ.docx](lesson_09/hw/Аппаратная_диагностика_ДЗ.docx) · [Журнал симулятора](lesson_09/hw/diagnostics-ram-report.txt)
+[Аппаратная_диагностика_ДЗ.docx](lesson_09/hw/Аппаратная_диагностика_ДЗ.docx) · [Журнал RAM](lesson_09/hw/diagnostics-ram-report.txt) · [Журнал GPU](lesson_09/hw/diagnostics-gpu-report.txt) · [Журнал PSU](lesson_09/hw/diagnostics-psu-report.txt)
 
 ## Самостоятельная работа
 
